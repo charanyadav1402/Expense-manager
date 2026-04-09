@@ -1,0 +1,6 @@
+streamlit
+pandas
+matplotlib
+cohere
+dateparser
+# pip install scikit-learn

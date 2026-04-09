@@ -1,0 +1,23 @@
+Date,Type,Category,Amount,Notes
+2025-10-01 00:00:00,Income,salary,50000.0,October salary
+2025-10-02,Expense,Food,800.0,Lunch and dinner
+2025-10-03,Expense,Transport,300.0,Cab fare
+2025-10-04,Expense,Entertainment,500.0,Movie ticket
+2025-10-05,Expense,Groceries,2000.0,Weekly groceries
+2025-10-06,Income,Freelance,7000.0,Graphic design project
+2025-10-07,Expense,Bills,3500.0,Electricity + Internet
+2025-10-08,Expense,Health,1200.0,Medicines
+2025-10-09,Expense,Food,1000.0,Restaurant
+2025-10-10,Expense,Shopping,2500.0,Clothes
+2025-09-01,Income,Salary,55000.0,september salary
+2025-09-02,Expense,food,900.0,lunch and dinner
+2025-09-03,Expense,transport,400.0,cab fare
+2025-09-05,Expense,groceries,1800.0,weekly groceries
+2025-09-07,Income,freelance,6000.0,project payment
+2025-09-10,Expense,bills,3200.0,electricity + internet
+2025-09-15,Expense,entertainment,700.0,movie
+2025-09-18,Expense,health,1000.0,medicines
+2025-09-20,Expense,shopping,2000.0,clothes
+2025-09-25,Expense,food,1200.0,restaurant
+2025-10-17,Income,salary,10000.0,October salary
+2025-10-17,Income,salary,10000.0,October salary
